@@ -18,7 +18,7 @@ order: 1
 
 <div class="fig fig--wide fig--cycle">
      <img src="{{ '/images/derived/ctx/AOLDR.jpg' | relative_url }}" alt="Historical bird's-eye map, La Ciudad de Guadalajara" loading="lazy">
-     <img class="alt" src="{{ '/images/derived/jmp/jmp-rdd.png' | relative_url }}" alt="Years of schooling by distance to the creek and avenue, showing the discontinuity between Guadalajara and Mexicaltzingo on one side and Analco on the other" loading="lazy">
+     <img class="alt" src="{{ '/images/derived/jmp/jmp-rdd.png' | relative_url }}" alt="Years of schooling (ages 15 and over) by distance to the creek: binned means and local linear fits, west side above east side at the boundary" loading="lazy">
      <img class="alt" src="{{ '/images/derived/jmp/jmp-attendance.png' | relative_url }}" alt="School attendance over time, 1930 to 2020: means for the west and east sides, and the east-west gap estimated by OLS and RDD" loading="lazy">
      <img class="alt" src="{{ '/images/derived/jmp/jmp-priming.png' | relative_url }}" alt="Share of tutoring choices by side and treatment: Map-After control versus Map-First treatment on the west and east sides, with randomization-inference p-values" loading="lazy">
 </div>
@@ -39,7 +39,7 @@ Can human capital gaps persist even after historically excluded communities gain
 {: .paper__links}
 
 *Awards: [ACES Dissertation Research Fellowship](https://www.acesecon.org/aces-dissertation-fellowship){:target="_blank"} 2026–2027 · [Economic History Association Dissertation Fellowship](https://eh.net/grants-fellowships/){:target="_blank"} 2026*<br>
-*Grants: UNU-WIDER 2024–2025 · CEPREMAP 2025 · PSE Stone Center 2025*
+*Grants: UNU-WIDER 2024–2025 · CEPREMAP 2025 · CEEY · PSE Stone Center 2025*
 {: .paper__award}
 
 </div>
