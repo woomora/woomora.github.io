@@ -42,6 +42,9 @@ Can human capital gaps persist even after historically excluded communities gain
 *Grants: UNU-WIDER 2024–2025 · CEPREMAP 2025 · CEEY · PSE Stone Center 2025*
 {: .paper__award}
 
+Media: [World Bank Development Impact](https://blogs.worldbank.org/en/impactevaluations/my-hood-has-my-back--but-does-it-hold-me-back--guest-post-by-gui){:target="_blank"} (en)
+{: .paper__media}
+
 </div>
 
 <div class="sechead" id="publications"><span class="seclabel">Publications</span></div>
