@@ -9,7 +9,11 @@ order: 4
 
 ## Apps
 
-- [Economics Department Rankings](https://woomora.github.io/department-rankings/){:target="_blank"} — 500 departments of economics worldwide, ranked with confidence sets by research output and citations, in total, per article or by field. It follows [Ham, Wright and Ye (2026)](https://doi.org/10.1093/ej/ueaf044){:target="_blank"} for the journal scores and [Mogstad, Romano, Shaikh and Wilhelm (2024)](https://doi.org/10.1093/restud/rdad006){:target="_blank"} for the confidence sets of the ranks, which they also used to rank economics journals and universities ([2022](https://doi.org/10.1257/pandp.20221064){:target="_blank"})
+- [Economics Department Rankings](https://woomora.github.io/department-rankings/){:target="_blank"}
+  {: style="margin:0"}
+
+  500 departments of economics worldwide, ranked with confidence sets by research output and citations, in total, per article or by field. It follows [Ham, Wright and Ye (2026)](https://doi.org/10.1093/ej/ueaf044){:target="_blank"} for the journal scores and [Mogstad, Romano, Shaikh and Wilhelm (2024)](https://doi.org/10.1093/restud/rdad006){:target="_blank"} for the confidence sets of the ranks, which they also used to rank economics journals and universities ([2022](https://doi.org/10.1257/pandp.20221064){:target="_blank"}).
+  {: .abstract}
 
 ## Packages
 
